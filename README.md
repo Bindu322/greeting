@@ -73,8 +73,8 @@ npm run test:watch
 
 ## Features verified by tests
 
-- Label **"Enter your Name"** is displayed.
+- Label **"Enter Your Name"** is displayed.
 - Text input has placeholder **"Type your name here"**.
 - Button **"Greet"** is present.
-- Clicking **Greet** shows **"Hello, &lt;name&gt;!"** below the button (or **"Hello, there!"** if empty).
-- One of three animations runs at random on each click; previous animation is cleared so they do not overlap.
+- Clicking **Greet** shows **"Hello "** with the name below the button (or **"Hello there"** if empty).
+- One of three animations (confetti, party popper, glowing burst) runs at random on each click; previous animation is cleared so they do not overlap.

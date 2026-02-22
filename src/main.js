@@ -8,7 +8,7 @@ function showGreeting() {
   const name = (nameInput?.value ?? '').trim();
   const displayName = name || 'there';
   if (greetingOutput) {
-    greetingOutput.textContent = `Hello, ${displayName}!`;
+    greetingOutput.textContent = `Hello ${displayName}`;
   }
   runRandomAnimation();
 }

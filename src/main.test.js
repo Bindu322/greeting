@@ -4,7 +4,7 @@ import { clearAnimation } from './animations.js';
 const mockHtml = `
   <div id="app">
     <main class="card">
-      <label for="name-input" id="name-label">Enter your Name</label>
+      <label for="name-input" id="name-label">Enter Your Name</label>
       <input type="text" id="name-input" placeholder="Type your name here" />
       <button type="button" id="greet-btn">Greet</button>
       <p id="greeting-output" class="greeting-output"></p>
@@ -29,10 +29,10 @@ afterEach(() => {
 });
 
 describe('Greeting App - UI elements', () => {
-  it('displays label "Enter your Name"', () => {
+  it('displays label "Enter Your Name"', () => {
     const label = document.getElementById('name-label');
     expect(label).toBeTruthy();
-    expect(label.textContent.trim()).toBe('Enter your Name');
+    expect(label.textContent.trim()).toBe('Enter Your Name');
   });
 
   it('has text input with placeholder "Type your name here"', () => {
@@ -56,7 +56,7 @@ describe('Greeting App - Greet behavior', () => {
 
     input.value = 'Alice';
     btn.click();
-    expect(output.textContent).toBe('Hello, Alice!');
+    expect(output.textContent).toBe('Hello Alice');
   });
 
   it('displays Hello with trimmed name when Greet is clicked', () => {
@@ -66,7 +66,7 @@ describe('Greeting App - Greet behavior', () => {
 
     input.value = '  Bob  ';
     btn.click();
-    expect(output.textContent).toBe('Hello, Bob!');
+    expect(output.textContent).toBe('Hello Bob');
   });
 
   it('displays Hello when input is empty (fallback)', () => {
@@ -77,7 +77,7 @@ describe('Greeting App - Greet behavior', () => {
     input.value = '';
     btn.click();
     expect(output.textContent).toContain('Hello');
-    expect(output.textContent).toBe('Hello, there!');
+    expect(output.textContent).toBe('Hello there');
   });
 
   it('displays greeting when Enter is pressed in input', () => {
@@ -86,7 +86,7 @@ describe('Greeting App - Greet behavior', () => {
 
     input.value = 'Charlie';
     input.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter' }));
-    expect(output.textContent).toBe('Hello, Charlie!');
+    expect(output.textContent).toBe('Hello Charlie');
   });
 });
 
